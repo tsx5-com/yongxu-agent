@@ -1,0 +1,17 @@
+{
+  "name": "yongxu-agent",
+  "version": "1.2.0",
+  "description": "永续视频号工作台的本机命令行与 MCP 工具",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "repository": "github:tsx5-com/yongxu-agent",
+  "homepage": "https://yongxu.ykt.cc/agent",
+  "engines": { "node": ">=24" },
+  "files": ["yongxu-cli", "yongxu-mcp", "skills", "CHANGELOG.md"],
+  "bin": {
+    "yongxu": "yongxu-cli/src/index.mjs",
+    "yongxu-mcp": "yongxu-mcp/src/index.mjs"
+  },
+  "scripts": { "test": "node --test tests/*.test.mjs" }
+}
